@@ -1,0 +1,3 @@
+# Apenas o projeto nato-alphabet usa dependência externa.
+# Os demais usam somente a biblioteca padrão do Python (turtle, random, time).
+pandas>=2.0

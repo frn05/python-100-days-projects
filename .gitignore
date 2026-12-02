@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Saídas geradas pelo Mail Merge (a pasta é mantida via .gitkeep)
+mail-merge/Output/ReadyToSend/*
+!mail-merge/Output/ReadyToSend/.gitkeep
