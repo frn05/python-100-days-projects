@@ -1,3 +1,6 @@
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
 # Keyword Method with iterrows()
 # {new_key:new_value for (index, row) in df.iterrows()}
 
